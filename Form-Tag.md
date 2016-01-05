@@ -13,7 +13,7 @@ public class MyController {
 In this case you can use the `<t:form>` tag like this to refer to this controller:
 
 ```xml
-<t:form action="/foobar">
+<t:form action="/foobar" method="POST">
   ...
 </t:form>
 ```
@@ -21,7 +21,7 @@ In this case you can use the `<t:form>` tag like this to refer to this controlle
 Assuming your context path is `/myapp` and your application path is `/mvc` the tag will render like this:
 
 ```html
-<form action="/myapp/mvc/foobar">
+<form action="/myapp/mvc/foobar" method="POST">
   ...
 </form>
 ```
