@@ -1,5 +1,6 @@
 **Intro**
 * [[Home]]
+* [[Requirements]]
 * [[Installation]]
 
 **Core Module**
