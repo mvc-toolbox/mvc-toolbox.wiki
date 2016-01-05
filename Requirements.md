@@ -1,5 +1,3 @@
-# Requirements
-
 As MVC Toolbox depends on the MVC 1.0 API, it has the same requirements. To use MVC 1.0 with MVC Toolbox, you will need a container supporting the following JavaEE APIs:
 
 * MVC 1.0
