@@ -8,6 +8,7 @@ Imagine your controller looks like this:
 public class MyController {
   /* ... */
 }
+```
 
 In this case you can use the `<t:form>` tag like this to refer to this controller:
 
@@ -25,7 +26,7 @@ Assuming your context path is `/myapp` and your application path is `/mvc` the t
 </form>
 ```
 
-The tag is using the *dynamic attributes* feature of JSP. This means that all other attributes you specify for the JSP tag will be rendered as attributes of the resulting `<form>` element.
+The tag is using JSP's *dynamic attributes* to implement something similar to JSF's pass-through attributes. This means that all other attributes you specify for the JSP tag will be rendered as attributes of the resulting `<form>` element.
 
 So if you using this in your JSP page:
 
