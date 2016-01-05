@@ -1,6 +1,15 @@
-The `<t:form>` is a very simple tag. Basically it just allows you to specify the `action` relative to the application path of your application. This way you won't need to use `${mvc.basePath}` to create a absolute URL yourself.
+The `<t:form>` tag is a very simple tag. Basically it just allows you to specify the `action` relative to the application path of your application. This way you won't need to use `${mvc.basePath}` to create a absolute URL yourself.
 
-So you can use the tag like this:
+Imagine your controller looks like this:
+
+```java
+@Path("/foobar")
+@Controller
+public class MyController {
+  /* ... */
+}
+
+In this case you can use the `<t:form>` tag like this to refer to this controller:
 
 ```xml
 <t:form action="/foobar">
@@ -8,7 +17,7 @@ So you can use the tag like this:
 </t:form>
 ```
 
-Assuming your context path is `/myapp` and your application path is `/mvc` the tag will render this:
+Assuming your context path is `/myapp` and your application path is `/mvc` the tag will render like this:
 
 ```html
 <form action="/myapp/mvc/foobar">
