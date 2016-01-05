@@ -1,5 +1,3 @@
-# Messages API
-
 Most applications need to display some kind of *messages* to the user. JSF for example
 solves this by providing the `FacesMessage` class and methods to queue them for rendering.
 
