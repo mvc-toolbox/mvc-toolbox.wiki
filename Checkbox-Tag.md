@@ -1,0 +1,22 @@
+The `<t:checkbox>` tag renders a standard HTML checkbox. It offers the following features:
+
+* Renders the initial checkbox state using a model property
+* Applies additional CSS class in case of validation errors
+
+## Basic usage
+
+When using the tag you should refer to a boolean model property using the `model` attribute:
+
+```xml
+<t:checkbox name="checkbox1" model="${someBooleanValue}"/>
+```
+
+If the expression `${someBooleanValue}` evaluates to `true`, the checkbox will be rendered as initially checked.
+
+## Validation
+
+You can use the `errorClass` attribute to specify a CSS class that should be added if the `BindingResult` contains a binding or validation error for the corresponding parameter.
+
+```xml
+<t:checkbox name="checkbox1" model="${someBooleanValue}" errorClass="validation-error"/>
+```
