@@ -36,8 +36,8 @@ So if you specify some arbitrary attribute like `data-foo` for the tag:
 It will be passed though to the rendered HTML element:
 
 ```html
-<t:checkbox name="checkbox1" checked="checked" value="true"
-            data-foo="bar"/>
+<checkbox name="checkbox1" checked="checked" value="true"
+          data-foo="bar"/>
 ```
 
 ## Full usage example
