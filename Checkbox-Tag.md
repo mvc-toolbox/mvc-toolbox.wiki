@@ -21,3 +21,7 @@ You can use the `errorClass` attribute to specify a CSS class that should be add
 <t:checkbox name="checkbox1" model="${someBooleanValue}" 
     errorClass="validation-error"/>
 ```
+
+## Full usage example
+
+Please refer to the documentation of the [[Input Tag]] for a full example of populating, rendering and validating forms. The same approach described there will work for `<t:checkbox>` as well.
