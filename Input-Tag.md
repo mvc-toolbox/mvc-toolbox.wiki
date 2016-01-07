@@ -18,7 +18,7 @@ You can use the `errorClass` attribute to specify a CSS class that should be add
 
 ```xml
 <t:input name="text1" type="text" model="${someInitialValue}"
-    errorClass="validation-error"/>
+         errorClass="validation-error"/>
 ```
 
 ## Dynamic attributes
