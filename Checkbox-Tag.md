@@ -18,5 +18,6 @@ If the expression `${someBooleanValue}` evaluates to `true`, the checkbox will b
 You can use the `errorClass` attribute to specify a CSS class that should be added if the `BindingResult` contains a binding or validation error for the corresponding parameter.
 
 ```xml
-<t:checkbox name="checkbox1" model="${someBooleanValue}" errorClass="validation-error"/>
+<t:checkbox name="checkbox1" model="${someBooleanValue}" 
+    errorClass="validation-error"/>
 ```
