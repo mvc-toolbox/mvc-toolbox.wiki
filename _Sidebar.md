@@ -9,6 +9,6 @@
 **JSP Tags**
 * [[Messages Tag]]
 * [[Form Tag]]
-* [[Checkbox Tag]]
 * [[Input Tag]]
+* [[Checkbox Tag]]
 * [[Select Tag]]
