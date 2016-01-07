@@ -25,18 +25,18 @@ You can use the `errorClass` attribute to specify a CSS class that should be add
 
 The tag is using JSP's *dynamic attributes* to implement something similar to JSF's pass-through attributes. This means that all other attributes you specify for the JSP tag will be rendered as attributes of the resulting `<input>` element.
 
-So if you specify some arbitrary attribute like `placeholder` for the tag:
+So if you specify some arbitrary attribute like `data-foo` for the tag:
 
 ```xml
 <t:input name="text1" type="text" model="${someInitialValue}" 
-         placeholder="Some placeholder text"/>
+         data-foo="bar"/>
 ```
 
 It will be passed though to the rendered HTML element:
 
 ```html
 <input name="text1" type="text" value="Foobar"
-         placeholder="Some placeholder text"/>
+       data-foo="bar"/>
 ```
 
 ## Full usage example
