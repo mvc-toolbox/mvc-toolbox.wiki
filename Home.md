@@ -13,3 +13,5 @@ Currently the project consists of two modules:
 * JSP taglib module
 
 Please refer to the sidebar on the right for details about the two modules.
+
+The source code repository contains a [showcase webapp](https://github.com/chkal/mvc-toolbox/tree/master/showcase) that can be deployed to Tomcat 8.0. This app demonstrates most of the features. So it is worth a look if you want to learn more about MVC Toolbox.
