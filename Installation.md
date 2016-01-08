@@ -1,9 +1,14 @@
-Add the following dependency to your `pom.xml`:
+Add the following dependencies to your `pom.xml`:
 
 ```xml
 <dependency>
   <groupId>de.chkal.mvc-toolbox</groupId>
   <artifactId>mvc-toolbox-core</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+</dependency>
+<dependency>
+  <groupId>de.chkal.mvc-toolbox</groupId>
+  <artifactId>mvc-toolbox-jsp</artifactId>
   <version>1.0.0-SNAPSHOT</version>
 </dependency>
 ```
