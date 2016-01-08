@@ -7,3 +7,9 @@ which can be helpful when creating MVC applications and are not covered by the s
 
 Please refer to the [[Installation]] section for setup instructions.
 
+Currently the project consists of two modules:
+
+* Core module
+* JSP taglib module
+
+Please refer to the sidebar on the right for details about the two modules.
