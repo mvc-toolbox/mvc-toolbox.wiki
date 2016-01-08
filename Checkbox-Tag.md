@@ -1,6 +1,7 @@
 The `<t:checkbox>` tag renders a standard HTML checkbox. It offers the following features:
 
 * Renders the initial checkbox state using a model property
+* Sets the `value` attribute correctly so the parameter can be bound to a boolean
 * Applies additional CSS class in case of validation errors
 
 ## Basic usage
