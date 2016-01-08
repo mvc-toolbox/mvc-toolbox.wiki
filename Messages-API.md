@@ -38,7 +38,7 @@ public class MyController {
 redirect the user to a new URL from your controller. The messages will be preserved
 in this case and will be rendered on the new page.
 
-## Rendering messages
+## Rendering messages manually
 
 You can access the `Messages` class in your view using the EL expression
 `#{toolbox.messages}`. There are various `get*()` methods to retrieve all
@@ -73,3 +73,7 @@ you could for example use something like this to display info messages:
 </c:if>
 <!-- Repeat for warnings and errors with corresponding styles -->
 ```
+
+## Rendering using the JSP taglib
+
+Instead of rendering the messages manually you can also use the [[Messages Tag]] provided by the JSP module.
