@@ -1,10 +1,12 @@
-Most applications need to display some kind of *messages* to the user. JSF for example
-solves this by providing the `FacesMessage` class and methods to queue them for rendering.
+Most applications need to display some kind of *messages* to the user. 
+JSF for example solves this by providing the `FacesMessage` class and 
+methods to queue them for rendering.
 
 ## Using the API
 
-To use the MVC Toolbox messages support, you will typically inject `Messages` into your
-controller and then use the various `add()` methods to queue messages for rendering.
+To use the MVC Toolbox messages support, you will have to inject `Messages` 
+into your controller and then use the various `add()` methods to add 
+messages for rendering.
 
 ```java
 @Path("/foobar")
@@ -34,9 +36,9 @@ public class MyController {
 }
 ```
 
-**NOTE:** Please note that the `Messages` class is `@RedirectScoped`. So you can
-redirect the user to a new URL from your controller. The messages will be preserved
-in this case and will be rendered on the new page.
+**NOTE:** Please note that the `Messages` class is `@RedirectScoped`. 
+So you can redirect the user to a new URL from your controller. 
+The messages will be preserved in this case and be rendered on the new page.
 
 ## Rendering messages manually
 
