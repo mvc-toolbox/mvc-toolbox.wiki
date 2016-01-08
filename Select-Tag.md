@@ -1,18 +1,19 @@
-The `<t:select>` tag renders a standard HTML select element. It offers the following features:
+The `<t:select>` tag renders a standard HTML `select` element. 
+It offers the following features:
 
-* Provides a simple way to dynamically render option elements
-* Automatically selects the "current" value(s) from a model property
-* Supports selecting a single or multiple options
-* Applies additional CSS class in case of validation errors
+* Provides a simple way to render a dynamic list of option elements
+* Automatically preselects the "current" value(s)
+* Supports selecting a single option or multiple ones
+* Applies additional CSS classes in case of validation errors
 
 ## Preparing the options
 
-A HTML select element always needs a list of option child elements to represent
-the things that the user can select.
+A HTML `select` element requires a list of `option` child elements to represent
+the things that the user can select from.
 
-As in most real world use cases the list of options is dynamically determined
+As in most real world use cases the list of options has to be built
 at runtime, MVC Toolbox requires you to prepare the options in the controller
-and put them into the model for rendering.
+and store them in the model for rendering.
 
 A single option is represented by the class `SelectOption`. The constructor
 of this class requires you to specify a `value` and a `label`. This is
@@ -23,9 +24,9 @@ the model:
 
 ```java
 models.put("pageSizes", Arrays.asList(
-    new SelectOption(10, "10"),
-    new SelectOption(25, "25"),
-    new SelectOption(50, "50")
+    new SelectOption(10, "10 items"),
+    new SelectOption(25, "25 items"),
+    new SelectOption(50, "50 items")
 ));
 ```
 
@@ -35,9 +36,9 @@ only use values which JAX-RS can later bind to Java types.
 
 ## Using the JSP tag
 
-To render the select element, you will have to use `<t:select>` and a nested
-`<t:options>` tag. The `<t:options>` tag should refer to the list of 
-`SelectOption`s using the `items` parameter.
+To render the select element, you will have to use `<t:select>` and one 
+(more more) nested `<t:options>` tag. The `<t:options>` tag should refer to the 
+`SelectOption` list using the `items` parameter.
 
 ```xml
 <t:select name="pageSize">
@@ -47,17 +48,17 @@ To render the select element, you will have to use `<t:select>` and a nested
 
 This will render the following HTML fragment.
 
-```xml
+```html
 <select name="pageSize">
-  <option value="10">10</option>
-  <option value="25">25</option>
-  <option value="50">50</option>
+  <option value="10">10 items</option>
+  <option value="25">25 items</option>
+  <option value="50">50 items</option>
 </select>
 ```
 
 If you render the select element this way, the browser will automatically 
 select the first option in the list. But usually you will want to preselect 
-one of the values yourself. You can do this by specifying the "current value"
+one of the values yourself. You can do this by specifying the current value
 with the `model` attribute like this.
 
 ```xml
@@ -66,7 +67,7 @@ with the `model` attribute like this.
 </t:select>
 ```
 
-If `${currentPageSize}` evaluates to `25`, the following HTML is rendered.
+If `${currentPageSize}` evaluates to `25`, the following HTML is rendered:
 
 ```xml
 <select name="pageSize">
@@ -76,8 +77,9 @@ If `${currentPageSize}` evaluates to `25`, the following HTML is rendered.
 </select>
 ```
 
-Please not the the value referred to by the `model` attribute has to match
-a `value` properties of one of the `SelectOption`s for the tag to work correctly. 
+Please note that the value referenced by the `model` attribute has to match
+a `value` property of one of the `SelectOption` instances for the tag 
+to work correctly. 
 
 ## Selecting multiple values
 
@@ -89,7 +91,8 @@ a single one. To do so you will have to:
 * Refer to a collection of values instead of a single one with the `model` 
   attribute to represent the initial selection.
 
-The following example shows how to change the  
+The following example shows an example which allows the user to select
+a number of languages:
 
 ```xml
 <t:select name="languages" model="${selectedLanguages}"
@@ -102,7 +105,7 @@ The following example shows how to change the
 
 You can use the `errorClass` attribute to specify a CSS class that should be 
 added if the `BindingResult` contains a binding or validation error for the 
-corresponding parameter.
+corresponding parameter (`pageSize` in this case).
 
 ```xml
 <t:select name="pageSize" model="${currentPageSize}"
