@@ -5,7 +5,7 @@
 
 **Core Module**
 * [[Messages API]]
-* [[Simple Redirects]]
+* [[Redirects]]
 
 **JSP Tags**
 * [[Messages Tag]]
