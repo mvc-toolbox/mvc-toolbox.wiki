@@ -6,6 +6,7 @@
 **Core Module**
 * [[Messages API]]
 * [[Redirects]]
+* [[Type-safe Views]]
 
 **JSP Tags**
 * [[Messages Tag]]
