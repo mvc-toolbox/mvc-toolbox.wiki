@@ -26,7 +26,7 @@ public class MyController {
 
         // Or you can construct the Message instance yourself
         messages.add(
-            new Message(Message.Severity.ERROR, "Something went wrong")
+            new MvcMessage(MvcMessage.Severity.ERROR, "Something went wrong")
         );
 
         return "view.jsp";
