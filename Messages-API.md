@@ -24,7 +24,7 @@ public class MyController {
         // You can create errors like this
         messages.add(Message.Severity.ERROR, "Something went wrong");
 
-        // Or you can construct the Message instance yourself
+        // Or you can construct the MvcMessage instance yourself
         messages.add(
             new MvcMessage(MvcMessage.Severity.ERROR, "Something went wrong")
         );
@@ -42,7 +42,7 @@ The messages will be preserved in this case and be rendered on the new page.
 
 ## Rendering messages manually
 
-You can access the `MvcMessages` class in your view using the EL expression
+You can access the `MvcMessages` class in your view using
 `#{toolbox.messages}`. There are various `get*()` methods to retrieve all
 messages or only those with a specific severity.
 
