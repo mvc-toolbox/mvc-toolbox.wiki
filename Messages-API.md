@@ -4,7 +4,7 @@ methods to queue them for rendering.
 
 ## Using the API
 
-To use the MVC Toolbox messages support, you will have to inject `Messages` 
+To use the MVC Toolbox messages support, you will have to inject `MvcMessages` 
 into your controller and then use the various `add()` methods to add 
 messages for rendering.
 
@@ -14,7 +14,7 @@ messages for rendering.
 public class MyController {
 
     @Inject
-    private Messages messages;
+    private MvcMessages messages;
 
     public String someMethod() {
 
@@ -36,13 +36,13 @@ public class MyController {
 }
 ```
 
-**NOTE:** Please note that the `Messages` class is `@RedirectScoped`. 
+**NOTE:** Please note that the `MvcMessages` class is `@RedirectScoped`. 
 So you can redirect the user to a new URL from your controller. 
 The messages will be preserved in this case and be rendered on the new page.
 
 ## Rendering messages manually
 
-You can access the `Messages` class in your view using the EL expression
+You can access the `MvcMessages` class in your view using the EL expression
 `#{toolbox.messages}`. There are various `get*()` methods to retrieve all
 messages or only those with a specific severity.
 
