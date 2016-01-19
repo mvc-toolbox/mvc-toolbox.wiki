@@ -22,7 +22,7 @@ public class MyController {
         messages.add("Awesome! This works!");
 
         // You can create errors like this
-        messages.add(Message.Severity.ERROR, "Something went wrong");
+        messages.add(MvcMessage.Severity.ERROR, "Something went wrong");
 
         // Or you can construct the MvcMessage instance yourself
         messages.add(
