@@ -1,15 +1,34 @@
+# Stable version
+
 Add the following dependencies to your `pom.xml`:
 
 ```xml
 <dependency>
   <groupId>de.chkal.mvc-toolbox</groupId>
   <artifactId>mvc-toolbox-core</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
+  <version>0.1</version>
 </dependency>
 <dependency>
   <groupId>de.chkal.mvc-toolbox</groupId>
   <artifactId>mvc-toolbox-jsp</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
+  <version>0.1</version>
+</dependency>
+```
+
+That's all! :)
+
+# Latest snapshots
+
+```xml
+<dependency>
+  <groupId>de.chkal.mvc-toolbox</groupId>
+  <artifactId>mvc-toolbox-core</artifactId>
+  <version>0.2-SNAPSHOT</version>
+</dependency>
+<dependency>
+  <groupId>de.chkal.mvc-toolbox</groupId>
+  <artifactId>mvc-toolbox-jsp</artifactId>
+  <version>0.2-SNAPSHOT</version>
 </dependency>
 ```
 
