@@ -1,4 +1,4 @@
-Hardcoding URIs in a template can be awkward. The Toolbox provides a [LinkTo][linkto] functionality to generate URIs by using the values of `@Path`, `@PathParam`, `@QueryParam` and `@MatrixParam` annotations. `LinkTo` can be used from a template but provides also a Builder which can be used from a Java class.
+Hardcoding URIs in a template can be awkward. The MVC Toolbox provides the [LinkTo][linkto] functionality to generate URIs by using the values of `@Path`, `@PathParam`, `@QueryParam` and `@MatrixParam` annotations. `LinkTo` can be used from a template but also provides a builder which can be used from Java code.
 
 A controller method can be referenced in three ways:
  
@@ -6,7 +6,7 @@ A controller method can be referenced in three ways:
 * The simple classname and method name.
 * The fully qualified classname and method name if the simple classname is ambiguous. 
 
-A `@LinkTarget` should be used unique per URI-template. This means it’s fine to use the same value for the same URI-template but with different HTTP methods. 
+A `@LinkTarget` should be used once per URI-template. This means it's fine to use the same value for the same URI-template but with different HTTP methods. 
 
 ## Usage
 
