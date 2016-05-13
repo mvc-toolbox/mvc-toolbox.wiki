@@ -124,13 +124,24 @@ public class SomeOtherController {
     @Inject
     private LinkTo linkTo;
 
-    @Inject
-    private Models models;
-
+    @GET
     public String root() {
-        models.put("link-1", linkTo.builderFor("some-target").param("foo", "bar").param("baz", 42).build());
-        models.put("link-2", linkTo.builderFor("LinkToController", "root").param("foo", "bar").param("baz", 42).build());
-        models.put("link-3", linkTo.builderFor(LinkToController.class, "root").param("foo", "bar").param("baz", 42).build());
+
+        URI link1 = linkTo.builderFor("some-target")
+            .param("foo", "bar")
+            .param("baz", 42)
+            .build();
+            
+        URI link2 = linkTo.builderFor("LinkToController", "root")
+            .param("foo", "bar")
+            .param("baz", 42)
+            .build();
+            
+        URI link3 = linkTo.builderFor(LinkToController.class, "root")
+            .param("foo", "bar")
+            .param("baz", 42)
+            .build();
+
         return "some-view.jsp";
     }
 
