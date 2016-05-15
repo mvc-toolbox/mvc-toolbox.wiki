@@ -23,7 +23,7 @@ A controller method to build the URI for can be referenced in three ways:
     ${toolbox.linkTo.target('some-target')}
     -> /mvc-toolbox-showcase/mvc/linkto
 
-**Note:** 
+**Note:** The same value of @LinkTarget can only used multiple times on different methods if these methods are using the same URI-template with different HTTP verbs.
 
 ### Using the simple classname and method name
 
