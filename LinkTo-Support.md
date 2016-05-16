@@ -44,7 +44,7 @@ ${toolbox.linkTo.method('LinkToController', 'root')}
 Please note that this only works if the simple class name is not ambiguous. Otherwise you have to use the FQCN of your controller instead:
 
 ```jsp
-${toolbox.linkTo.method('de.chkal.mvctoolbox.showcase.linkto.LinkToController', 'root')}
+${toolbox.linkTo.method('com.example.myapp.LinkToController', 'root')}
 <!-- /mvc-toolbox-showcase/mvc/linkto -->
 ```
 
