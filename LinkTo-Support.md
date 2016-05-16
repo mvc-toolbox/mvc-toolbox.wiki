@@ -159,7 +159,7 @@ ${toolbox.linkTo.target('list-params', [42, 'baz'])}
 <!-- /mvc-toolbox-showcase/mvc/list-params/path/42/baz -->
 ```
 
-**Note:** Please note that this syntax can only be used if there are only path parameters in the URI-template.
+Please note that this syntax can only be used if there are only path parameters in the URI-template.
 
 ## Building URIs programmatically
 
