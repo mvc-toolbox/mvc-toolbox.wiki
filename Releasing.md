@@ -40,3 +40,5 @@ Merge everything to master:
     $ git branch -d release
     $ git push
     $ git push --tags
+
+Finally update the versions on the "Installation" wiki page.
