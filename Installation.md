@@ -6,12 +6,12 @@ Add the following dependencies to your `pom.xml`:
 <dependency>
   <groupId>de.chkal.mvc-toolbox</groupId>
   <artifactId>mvc-toolbox-core</artifactId>
-  <version>0.1</version>
+  <version>0.2</version>
 </dependency>
 <dependency>
   <groupId>de.chkal.mvc-toolbox</groupId>
   <artifactId>mvc-toolbox-jsp</artifactId>
-  <version>0.1</version>
+  <version>0.2</version>
 </dependency>
 ```
 
@@ -23,12 +23,12 @@ That's all! :)
 <dependency>
   <groupId>de.chkal.mvc-toolbox</groupId>
   <artifactId>mvc-toolbox-core</artifactId>
-  <version>0.2-SNAPSHOT</version>
+  <version>0.3-SNAPSHOT</version>
 </dependency>
 <dependency>
   <groupId>de.chkal.mvc-toolbox</groupId>
   <artifactId>mvc-toolbox-jsp</artifactId>
-  <version>0.2-SNAPSHOT</version>
+  <version>0.3-SNAPSHOT</version>
 </dependency>
 ```
 
