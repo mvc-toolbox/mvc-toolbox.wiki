@@ -41,4 +41,4 @@ Merge everything to master:
     $ git push
     $ git push --tags
 
-Finally update the versions on the "Installation" wiki page.
+Finally update the versions on the [[Installation]] page.
