@@ -32,7 +32,7 @@ ${toolbox.linkTo.target('some-target')}
 <!-- /mvc-toolbox-showcase/mvc/linkto -->
 ```
 
-**Note:** The same value of @LinkTarget can only used multiple times on different methods if these methods are using the same URI-template with different HTTP verbs.
+**Note:** The same value of @LinkTarget can only be used multiple times on different methods if these methods are using the same URI-template with different HTTP verbs.
 
 But you don't have to use `@LinkTarget` to use the LinkTo feature. You can also reference a controller method with the simple class name of your controller and the method name:
 
