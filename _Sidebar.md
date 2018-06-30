@@ -7,7 +7,6 @@
 * [[Messages API]]
 * [[Redirects]]
 * [[Type-safe Views]]
-* [[LinkTo Support]]
 
 **JSP Tags**
 * [[Messages Tag]]
