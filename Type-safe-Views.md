@@ -1,4 +1,4 @@
-The MVC 1.0 specification uses strings to refer to views. This means that
+The Jakarta MVC specification uses strings to refer to views. This means that
 you typically return the name of a view from a controller method to
 select it for rendering like this:
 
