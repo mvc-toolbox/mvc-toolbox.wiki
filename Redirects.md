@@ -1,4 +1,4 @@
-The MVC 1.0 specification supports a way for letting the controller 
+The Jakarta MVC specification supports a way for letting the controller 
 redirect the user to a new URL by returning a special string like this:
 
 ```java
@@ -22,7 +22,7 @@ Therefore MVC Toolbox ships with a simple helper class called `Redirect`.
 ## Basic usage
 
 Basically `Redirect` is a builder like class which helps you to construct
-the value to return from your controller so that MVC 1.0 can perform 
+the value to return from your controller so that Jakarta MVC can perform 
 the corresponding redirect.
 
 The redirect shown in the example above can be created using `Redirect` 
