@@ -26,7 +26,7 @@ Log into Sonatype OSS Then "close" and "release" the staging repository.
 
 If everything worked fine, tag the revision:
 
-    $ git tag 0.1
+    $ git tag -a 0.1
 
 Update the version:
 
